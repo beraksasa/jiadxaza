@@ -1,0 +1,13 @@
+{
+  "name": "jiadxaza",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "login:ml": "node scripts/ml-login.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "playwright": "^1.49.1"
+  }
+}
